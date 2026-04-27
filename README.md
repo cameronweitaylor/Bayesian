@@ -8,7 +8,7 @@ Bayesian ML model predicting component degradation over time. Built with NumPyro
 - `deployable.ipynb` — minimal inference notebook, loads trained samples + predicts
 - `enhanced_model_samples.pkl` — pickled posterior samples from MCMC
 - `predictions.csv` — output predictions
-- `bml-component-data.csv` — feature data (**not included**, required at runtime)
+- `bml-component-data.csv` — feature data (required at runtime)
 
 ## Model
 
@@ -54,5 +54,4 @@ Python 3.10+. See `requirements.txt`.
 
 ## Notes
 
-- `enhanced_model_samples.pkl` ~10MB — under GitHub 100MB cap, commits fine. For larger, use Git LFS.
-- `bml-component-data.csv` not committed (data privacy). Place in repo root before running.
+
